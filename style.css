@@ -270,3 +270,19 @@ video{display:block;width:100%;max-height:70dvh;aspect-ratio:16/9;background:bla
  .case-brief p{font-size:15px}
  .case .case-result{font-size:14px}
 }
+
+/* Online resume */
+#honors time,.resume-honors time{font-weight:500;font-variant-numeric:tabular-nums;white-space:nowrap;color:#324c69}
+#honors time small,.resume-honors time small{display:block;font-size:12px;line-height:1.5;color:#536b84;font-weight:400}
+#resume{padding:0;width:min(94vw,690px);max-height:90dvh;overscroll-behavior:contain}
+#resume .resume-top{position:sticky;top:0;z-index:1;display:flex;align-items:center;justify-content:space-between;background:#0b2039;color:#fff;padding:16px clamp(18px,4vw,34px)}
+#resume h3{font-size:clamp(18px,4vw,23px);margin:0;letter-spacing:0;line-height:1.25}
+#resume .close{position:static;flex-shrink:0;color:#fff;background:transparent;font-size:27px;line-height:1;width:36px;height:36px}
+.resume-body{padding:18px clamp(18px,4vw,34px) 30px;font-size:15px;line-height:1.7;color:#324962}
+.resume-body a{color:#125a88;overflow-wrap:anywhere}
+.resume-body h4{font-size:17px;margin:23px 0 12px;border-bottom:1px solid #cedbe5;padding-bottom:5px;color:#164970}
+.resume-body strong{color:#0e213a}
+.resume-body>div+div{margin-top:12px}
+.resume-honors{list-style:none;padding:0}
+.resume-honors li{display:grid;grid-template-columns:66px 1fr;gap:10px;font-size:14px;margin-top:12px}
+@media(max-width:400px){.resume-body{font-size:14px}.resume-honors li{grid-template-columns:52px 1fr;font-size:13px}}
