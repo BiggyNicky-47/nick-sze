@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#081426">
+  <meta name="description" content="香港大学施正钧的项目与经历。了解 StockLens、科技产品开发和创业实践，查看简历或联系本人。">
+  <title>施正钧 · Nick Sze</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header id="top">
+    <nav class="wrap" aria-label="主导航" data-label="Main navigation">
+      <a class="brand" href="#top">Nick Sze</a>
+      <div class="links" id="navigation">
+        <a href="#stocklens">StockLens</a>
+        <a href="#work" data-en="Projects">项目</a>
+        <a href="#about" data-en="About">关于我</a>
+        <a href="#contact" data-en="Contact">联系方式</a>
+      </div>
+      <div class="actions">
+        <button id="language" aria-label="Switch to English">EN</button>
+        <button id="menu" aria-controls="navigation" aria-expanded="false" aria-label="菜单" data-label="Menu"><i></i><i></i></button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <div class="wrap hero-inner">
+        <div class="portrait" aria-hidden="true">
+          <div class="orbit one"><i></i></div>
+          <div class="orbit two"><i></i></div>
+          <div class="orbit three"></div>
+          <img src="assets/nick.webp" width="1280" height="1418" fetchpriority="high" alt="">
+        </div>
+        <div class="intro">
+          <div class="eyebrow status" data-en="Seeking internships and mentorship">寻求实习机会与导师指导</div>
+          <h1 data-en="Nick Sze">施正钧</h1>
+          <p class="name" data-en="施正钧">Nick Sze</p>
+          <p class="uni" data-en="The University of Hong Kong · BGLIS, Year 1">香港大学 · 创领未来学士（BGLIS）一年级</p>
+          <p class="focus" data-en="I build technology prototypes and explore how to bring them to market through new ventures.">我关注科技产品开发、商业化与创业。</p>
+          <div class="buttons">
+            <a href="#contact" class="btn blue"><span data-en="Get in touch">联系我</span><span aria-hidden="true">↘</span></a>
+            <button class="btn outline" data-open="resume"><span data-en="Résumé">查看简历</span><span aria-hidden="true">↗</span></button>
+          </div>
+        </div>
+        <a href="#stocklens" class="scroll"><span aria-hidden="true">↓</span> <span data-en="Explore my work">浏览作品</span></a>
+      </div>
+    </section>
+    <section id="stocklens" class="feature">
+      <div class="wrap">
+        <div class="linehead"><span data-en="Featured project">代表项目</span><span>2026</span></div>
+        <div class="showcase">
+          <div>
+            <h2>StockLens</h2>
+            <h3 data-en="What can we cook with what’s in the fridge?">用冰箱里现有的食材，今天能做什么？</h3>
+            <p data-en="I built a web prototype for families who cook at home. It records groceries, flags food nearing expiry and suggests recipes based on what’s available.">我为常在家做饭的家庭独立开发了这套网页原型。它记录冰箱里的食材，提醒哪些快到期，再根据库存推荐菜谱。</p>
+            <div class="buttons">
+              <button class="btn green" data-open="film"><span class="play" aria-hidden="true"></span><span data-en="Watch film">观看短片</span><small>01:07</small></button>
+              <a class="text-link" href="https://github.com/BiggyNicky-47/Stocklens" target="_blank" rel="noopener">GitHub ↗</a>
+            </div>
+          </div>
+          <div class="product">
+            <div class="halo"></div>
+            <img class="device" src="assets/cam-s1-white.png" alt="CAM S1 概念相机" data-alt="CAM S1 camera concept">
+            <img class="screen" src="assets/fridge.webp" alt="StockLens 冰箱库存界面" data-alt="StockLens inventory screen">
+          </div>
+        </div>
+        <section class="research">
+          <h3 data-en="Why I started with the fridge">为什么从冰箱入手</h3>
+          <div class="findings">
+            <div>
+              <strong data-en="Over 1.05 billion tonnes">超 10.5 亿吨</strong>
+              <p data-en="Food wasted globally each year at the consumer level, according to the UN.">联合国估算的全球消费端年度食物浪费量。</p>
+              <a class="source" href="https://unstats.un.org/sdgs/report/2026/goal-12/" target="_blank" rel="noopener" data-en="UN Sustainable Development Goals Report 2026 ↗">联合国《2026 年可持续发展目标报告》 ↗</a>
+            </div>
+            <div>
+              <strong>72%</strong>
+              <p data-en="of surveyed households reported food expiring at least once a month.">的受访家庭至少每月发现一次食材过期。</p>
+              <small data-en="Project survey · 37% monthly, 19% every two weeks, 16% weekly">项目问卷中，每月 37%，每两周 19%，每周 16%</small>
+            </div>
+            <div>
+              <strong>72%</strong>
+              <p data-en="of respondents found it hard to decide what to cook.">的受访者表示难以决定吃什么。</p>
+              
+            </div>
+          </div>
+        </section>
+        <section class="hardware">
+          <div>
+            <h3 data-en="Inside the CAM S1 concept">CAM S1 七层结构</h3>
+            <p data-en="I plan to build a working camera first, then test its view and recognition accuracy inside a fridge. Once the prototype works, I’ll invite families to see whether reminders help them use food before it expires.">我计划先做出相机样机，在冰箱内测试取景范围和识别效果。样机能稳定运行后，再邀请家庭试用，观察临期提醒能否帮助大家及时用掉食材。</p>
+          </div>
+          <figure>
+            <a href="assets/cam-s1-layers.webp" target="_blank" rel="noopener"><img src="assets/cam-s1-layers.webp" loading="lazy" alt="放大查看 CAM S1 七层结构概念图" data-alt="Enlarge the exploded view of the seven CAM S1 components"></a>
+            <ol>
+              <li data-en="Front housing">雾白前壳</li>
+              <li data-en="Shutter switch">顶部遮片拨键</li>
+              <li data-en="Recessed glass">下沉黑玻璃</li>
+              <li data-en="Wide-angle lens">广角镜组</li>
+              <li data-en="Control board">识别主控板</li>
+              <li data-en="Rear cover and power port">后盖与供电口</li>
+              <li data-en="Magnetic mount">磁吸底座</li>
+            </ol>
+          </figure>
+        </section>
+      </div>
+    </section>
+    <section id="work" class="wrap section">
+      <div class="linehead"><span data-en="More projects">其他项目</span><span>2025 — 2026</span></div>
+      <h2 data-en="Selected work">项目与创业实践</h2>
+      <details id="parklink">
+        <summary><b>Parklink</b><span data-en="Shared parking for commuters">为通勤者匹配闲置住宅车位</span></summary>
+        <p data-en="Parklink is a proposal for a shared parking platform in Shanghai. Residents or property managers list parking spaces that sit empty during the day, set prices and available hours, and let commuters reserve a spot near work.">Parklink 是我们为上海通勤者设计的共享停车方案。业主或物业可以把白天空置的住宅车位放到平台上，自行设定时段与价格。上班族则可以提前预订办公楼附近的车位。</p>
+        <p data-en="I co-wrote the business plan and built a five-year financial model to explore how customer growth and operating costs would affect margins. We proposed raising RMB 5 million. The plan placed first in business idea evaluation at DECA China and earned an Award of Excellence at ICDC.">我参与撰写商业计划书，搭建五年期财务模型，分析用户增长与运营成本对利润率的影响，并提出 500 万元融资方案。项目获 DECA 中国全国赛商业构想评估第一名及国际赛卓越奖。</p>
+      </details>
+      <details id="truth-and-lie">
+        <summary><b>Truth and Lie</b><span data-en="A 3D strategy game about bluffing">三维策略游戏 · 心理博弈</span></summary>
+        <p data-en="A traveller with missing memories enters a snowbound tavern and faces a mysterious opponent. Both play by the same rules. The player chooses four abilities to stake, draws items and decides when to bluff. A lost wager can narrow the player’s field of view or limit what they can carry.">一名失去记忆的旅人走进雪夜酒馆，与神秘对手展开博弈。双方遵循同一套规则。玩家先选定四项可以押上的能力，再抽取道具，决定何时虚张声势。输掉一轮，下一轮的视野可能变窄，能携带的道具也可能变少。</p>
+        <div class="game-gallery">
+          <figure><img src="assets/tavern.webp" loading="lazy" alt="雪夜中的酒馆外景" data-alt="The tavern on a snowy night"><figcaption data-en="Setting · The tavern">场景设定 · 雪夜酒馆</figcaption></figure>
+          <figure><img src="assets/duel.webp" loading="lazy" alt="桌边对峙的双方" data-alt="Two opponents facing each other"><figcaption data-en="Concept art · The duel">概念设计 · 双方对峙</figcaption></figure>
+          <figure><img src="assets/ending.webp" loading="lazy" alt="帷幕下的旅人" data-alt="The traveller beneath the curtain"><figcaption data-en="Narrative art · Endings">叙事设计 · 多重结局</figcaption></figure>
+        </div>
+        <p data-en="My HKU teammates and I built a playable first-person prototype in about 30 hours. Using Three.js and FastAPI, I worked on turns, state synchronisation and the computer opponent. When an item changes the rules of a turn, the game has to update both sides consistently.">我和港大同学用约 30 小时完成了可玩的第一人称原型。我用 Three.js 和 FastAPI 实现了回合机制、状态同步和电脑对手逻辑。每当道具改变回合规则，程序都要同步更新双方的游戏状态。</p>
+      </details>
+      <details>
+        <summary><b>IMMC</b><span data-en="Mathematical modelling · Data analysis">数学建模 · 数据分析</span></summary>
+        <p data-en="Our four-person team evaluated travel, rest time and competitive balance in sports scheduling. The model projected a 51.14% emissions reduction. We reached the top 7% internationally.">我在四人团队中分析赛事出行、休息时间和赛程公平性。模型预计可减少 180 万公里出行里程及 51.14% 的排放。团队入围国际赛决赛，排名前 7%。</p>
+      </details>
+    </section>
+    <section id="about" class="about">
+      <div class="wrap section">
+        <div class="linehead"><span data-en="About me">关于我</span><span data-en="Hong Kong · Shanghai">香港 · 上海</span></div>
+        <div class="bio">
+          <div>
+            <article class="story">
+              <h2 data-en="A. I like starting from scratch">A. 我喜欢从零开始</h2>
+              <p data-en="In high school, I was the starting power forward on the basketball team. I also broke the Xuhui District shot put record.">高中时，我是篮球队的首发大前锋，也曾打破徐汇区铅球纪录。</p>
+              <p data-en="At the University of Hong Kong, I joined five teams at St. John’s College. Swimming, lacrosse, handball, field hockey and volleyball. In many of these sports, I had to learn all over again how to be a teammate.">进入香港大学后，我加入了圣约翰学院的五支运动队。游泳、棍网球、手球、曲棍球和排球。其中许多项目，都需要我重新学习如何成为一名队员。</p>
+              <p data-en="That willingness to start again has also shaped how I study and approach entrepreneurship.">这种愿意重新开始的习惯，也贯穿了我的学习和创业经历。</p>
+            </article>
+            <article class="story">
+              <h2 data-en="B. My interests are hard to sum up in a single major">B. 我的兴趣很难被一门专业概括</h2>
+              <p data-en="In high school, I studied economics, physics, chemistry, biology and computer science alongside one another. I took 12 AP exams and earned the highest score on every one.">高中时，我同时学习经济学、物理、化学、生物和计算机科学，最终参加了 12 门 AP 考试，全部取得满分。</p>
+              <p data-en="I enjoy moving between disciplines. Economics makes me ask whether a product is worth investing in. Computer science gives me the skills to build it. The natural sciences have taught me to keep asking how things work.">我享受不同学科之间的切换。经济学让我思考一个产品是否值得投入，计算机科学让我有能力将它做出来，而自然科学则让我习惯追问事物运行的原理。</p>
+              <p data-en="That’s why I chose the Bachelor of Global Leadership, Innovation and Society (BGLIS) at the University of Hong Kong.">这也是我选择香港大学创领未来学士（BGLIS）的原因。</p>
+            </article>
+          </div>
+          <div class="photos">
+            <figure>
+              <img class="spark-photo" src="assets/spark.webp" loading="lazy" alt="施正钧在 SPARK 设计思维挑战现场佩戴教育者胸牌" data-alt="Nick Sze wearing his educator badge at the SPARK Design Thinking Challenge">
+              <figcaption>
+                <strong data-en="Educator · Student Coach">教育者 · 学生教练</strong>
+                <span data-en="SPARK Design Thinking Challenge">SPARK 设计思维挑战</span>
+              </figcaption>
+            </figure>
+            <figure>
+              <img src="assets/college.webp" loading="lazy" alt="港大圣约翰学院泳队队员施正钧" data-alt="Nick Sze, member of the St. John’s College swim team at HKU">
+              <figcaption>
+                <strong data-en="Swim team member">泳队队员</strong>
+                <span data-en="St. John’s College, HKU">港大圣约翰学院</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="history">
+          <h3 data-en="Experience & awards">经历与荣誉</h3>
+          <ul>
+            <li><time>2026</time><span data-en="Hong Kong Economics Olympiad · Individual Distinction, Top 4">香港经济学奥林匹克国际赛 · 个人优异奖，前四名</span></li>
+            <li><time>2025</time><span data-en="DECA · First in business idea evaluation in China, ICDC Award of Excellence">DECA 商业挑战赛 · 中国赛商业构想评估第一名，国际赛卓越奖</span></li>
+            <li><time>2025</time><span data-en="IMMC · International finalist, top 7%">国际数学建模挑战赛 IMMC · 国际赛决赛，前 7%</span></li>
+            <li><time>2025.08</time><span data-en="LinkWise · Data annotation intern, speech recognition">临科智华 LinkWise · 语音识别数据标注实习生</span></li>
+            <li><time>2025.07</time><span data-en="Jiansheng Technology Group · Business operations intern, semiconductor development and manufacturing">键升科技集团 · 业务运营实习生，了解半导体研发与制造流程</span></li>
+            <li><time>2024</time><span data-en="World Economics Cup · Continental silver, top 15%">世界经济杯 · 洲际赛银奖，前 15%</span></li>
+            <li><time>2023</time><span data-en="FBLA · Top 10 nationally in multiple events">FBLA 商业竞赛 · 多个赛项进入全国前十</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+    <footer id="contact">
+      <div class="wrap section">
+        <div class="linehead"><span data-en="Contact">联系方式</span><a href="#top" data-en="Back to top ↑">回到顶部 ↑</a></div>
+        <div class="contact-grid">
+          <div>
+            <h2 data-en="Get in touch">联系我</h2>
+            <p data-en="I’m looking for internships in product development and commercialisation, and for mentors who can advise me on prototyping, user testing and starting a business.">我希望在科技产品开发或商业化团队实习，也期待行业前辈在原型开发、用户测试和创业方面给予指导。</p>
+            <div id="direct">
+              <div class="email"><a href="mailto:nicksze0407@connect.hku.hk" id="address">nicksze0407@connect.hku.hk</a><button id="copy" data-en="Copy">复制</button></div>
+            </div>
+            <button class="btn outline" data-open="resume"><span data-en="Résumé">查看简历</span> ↗</button>
+          </div>
+          <section class="employers" aria-labelledby="employer-title">
+            <div class="eyebrow" data-en="HKU Talent Showcase · Hangzhou">港大卓越人才论坛 · 杭州站</div>
+            <h3 id="employer-title" data-en="Employer registration">雇主信息登记</h3>
+            <p data-en="Share your contact details and role description with the forum. Participating students can follow up after the showcase.">请在大会飞书表单中留下联系方式和岗位简介，供参展学生会后联系。</p>
+            <a class="btn blue" href="https://my.feishu.cn/share/base/shrcn98Oz7GwlVR9853ASuioaFg" target="_blank" rel="noopener noreferrer"><span data-en="Open form in Feishu">填写雇主信息登记表</span> ↗</a>
+          </section>
+        </div>
+        <div class="foot">© 2026 Nick Sze</div>
+      </div>
+    </footer>
+  </main>
+  <dialog id="resume">
+    <button class="close" aria-label="关闭" data-label="Close">×</button>
+    <h3 data-en="Résumé">个人简历</h3>
+    <div class="cv"><a href="assets/Nick-Sze-CN.pdf" target="_blank" rel="noopener">中文简历 ↗</a><a href="assets/Nick-Sze-CN.pdf" download data-en="Download">下载</a></div>
+    <div class="cv"><a href="assets/Nick-Sze-EN.pdf" target="_blank" rel="noopener">English CV ↗</a><a href="assets/Nick-Sze-EN.pdf" download data-en="Download">下载</a></div>
+  </dialog>
+  <dialog id="film">
+    <button class="close" aria-label="关闭" data-label="Close">×</button>
+    <h3 data-en="StockLens · A tale of two tomatoes">StockLens · 两颗番茄的故事</h3>
+    <video src="assets/stocklens.mp4" preload="none" poster="assets/film.webp" controls playsinline></video>
+  </dialog>
+</body>
+</html>
