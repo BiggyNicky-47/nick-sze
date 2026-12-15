@@ -29,7 +29,7 @@ document.addEventListener('keydown', event => {
 
 function translate() {
   document.querySelectorAll('[data-resume-link]').forEach(link => {
-    link.href = english ? 'resume-en.html' : 'resume.html';
+    link.href = english ? 'assets/Nick-Sze-EN.pdf' : 'assets/Nick-Sze-CN.pdf';
   });
   document.documentElement.lang = english ? 'en' : 'zh-CN';
   language.textContent = english ? '中文' : 'EN';
@@ -89,7 +89,6 @@ if (cvPicker && typeof cvPicker.showModal === 'function') {
     link.setAttribute('aria-controls','cv-picker');
     link.addEventListener('click', event => {
       if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
-      cvPicker.querySelector('[data-cv-web]').href = link.href;
       cvPicker.showModal();
       if (cvPicker.open) event.preventDefault();
     });
