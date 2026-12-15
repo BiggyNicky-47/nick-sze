@@ -28,6 +28,9 @@ document.addEventListener('keydown', event => {
 });
 
 function translate() {
+  document.querySelectorAll('[data-resume-link]').forEach(link => {
+    link.href = english ? 'resume-en.html' : 'resume.html';
+  });
   document.documentElement.lang = english ? 'en' : 'zh-CN';
   language.textContent = english ? '中文' : 'EN';
   language.setAttribute('aria-label', english ? '切换到中文' : 'Switch to English');

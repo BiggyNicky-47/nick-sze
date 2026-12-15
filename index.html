@@ -7,7 +7,7 @@
   <meta name="description" content="香港大学施正钧的项目与经历。了解 StockLens、科技产品开发和创业实践，查看简历或联系本人。">
   <title>施正钧 · Nick Sze</title>
   <link rel="stylesheet" href="style.css?v=20261215-5">
-  <script src="site.js" defer></script>
+  <script src="site.js?v=resume6" defer></script>
 </head>
 <body>
   <header id="top">
@@ -43,7 +43,7 @@
           <p class="focus" data-en="I build technology prototypes and explore how to bring them to market through new ventures.">我关注科技产品开发、商业化与创业。</p>
           <div class="buttons">
             <a href="#contact" class="btn blue"><span data-en="Get in touch">联系我</span><span aria-hidden="true">↘</span></a>
-            <button class="btn outline" data-open="resume"><span data-en="Résumé">查看简历</span><span aria-hidden="true">↗</span></button>
+            <a class="btn outline" href="resume.html" data-resume-link><span data-en="Résumé">查看简历</span><span aria-hidden="true">↗</span></a>
           </div>
         </div>
         <a href="#about" class="scroll"><span aria-hidden="true">↓</span> <span data-en="About me">个人介绍</span></a>
@@ -215,7 +215,7 @@
             <div id="direct">
               <div class="email"><a href="mailto:nicksze0407@connect.hku.hk" id="address">nicksze0407@connect.hku.hk</a><button id="copy" data-en="Copy">复制</button></div>
             </div>
-            <button class="btn outline" data-open="resume"><span data-en="Résumé">查看简历</span> ↗</button>
+            <a class="btn outline" href="resume.html" data-resume-link><span data-en="Résumé">查看简历</span> ↗</a>
           </div>
           <section class="employers" aria-labelledby="employer-title">
             <div class="eyebrow" data-en="HKU Talent Showcase · Hangzhou">港大卓越人才论坛 · 杭州站</div>
@@ -228,43 +228,7 @@
       </div>
     </footer>
   </main>
-  <dialog id="resume" aria-labelledby="cv-name">
-    <div class="resume-top">
-      <h3 id="cv-name" data-en="Nick Sze · Zheng Jun Sze">施正钧 · Nick Sze</h3>
-      <button class="close" aria-label="关闭简历" data-label="Close résumé">×</button>
-    </div>
-    <div class="resume-body">
-      <div class="pdf-options" style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:14px">
-        <a class="btn blue" style="color:#092340;flex:1;white-space:nowrap;padding:10px 12px;font-size:14px;min-height:44px" href="assets/Nick-Sze-CN.pdf" target="_blank" rel="noopener" data-en="Chinese PDF ↗">中文 PDF ↗</a>
-        <a class="btn blue" style="color:#092340;flex:1;white-space:nowrap;padding:10px 12px;font-size:14px;min-height:44px" href="assets/Nick-Sze-EN.pdf" target="_blank" rel="noopener" data-en="English PDF ↗">英文 PDF ↗</a>
-      </div>
-      <a href="mailto:nicksze0407@connect.hku.hk">nicksze0407@connect.hku.hk</a>
-      <h4 data-en="Education">教育背景</h4>
-      <div><strong data-en="The University of Hong Kong · 2026–2030">香港大学 · 2026–2030</strong><p data-en="Bachelor of Global Leadership, Innovation and Society (BGLIS). Coursework includes mathematics for AI, economics, and technology and civilisation.">创领未来学士（BGLIS）。课程涵盖人工智能数学基础、经济学和科技与文明。</p></div>
-      <div><strong data-en="Shanghai High School International Division · 2022–2026">上海中学国际部 · 2022–2026</strong><p data-en="Scored 5 on all 12 AP exams.">12 门 AP 考试均获 5 分。</p></div>
-      <h4 data-en="Internships">实习经历</h4>
-      <div><strong data-en="LinkWise · Aug 2025">临科智华 LinkWise · 2025.08</strong><p data-en="Data annotation intern working on speech recognition.">数据标注实习生，负责语音识别数据标注。</p></div>
-      <div><strong data-en="Jiansheng Technology Group · Jul 2025">键升科技集团 · 2025.07</strong><p data-en="Business operations intern studying semiconductor R&amp;D and manufacturing processes.">业务运营实习生，了解半导体研发与制造流程。</p></div>
-      <h4 data-en="Projects">项目经历</h4>
-      <div><strong data-en="StockLens · Independent developer">StockLens · 独立开发</strong><p data-en="Built a website prototype that tracks household groceries, flags expiry dates and suggests recipes.">开发家庭食材管理网站原型，整合库存记录、临期提醒和菜谱推荐。</p></div>
-      <div><strong data-en="Parklink · Business plan co-author">Parklink · 商业计划书联合撰写人</strong><p data-en="Built a five-year financial model for shared parking and contributed to a proposal to raise RMB 5 million. Received the DECA ICDC Award of Excellence.">为共享停车方案搭建五年财务模型，参与拟定 500 万元融资计划。获 DECA 国际赛卓越奖。</p></div>
-      <div><strong data-en="Truth and Lie · Engineer">Truth and Lie · 工程开发</strong><p data-en="Built a playable 3D prototype with HKU teammates in about 30 hours. Implemented turns, state synchronisation and opponent logic.">与港大同学用约 30 小时完成 3D 策略游戏原型，负责回合机制、状态同步和电脑对手逻辑。</p></div>
-      <div><strong data-en="IMMC · Data Analyst">IMMC 数学建模 · 数据分析员</strong><p data-en="Analysed scheduling, travel and emissions data in a team of four. The model projected 1.8 million fewer kilometres of travel and a 51.14% reduction in emissions.">在四人团队中分析赛程、出行和排放数据。模型预测可减少 180 万公里出行里程，排放量可降低 51.14%。</p></div>
-      <h4 data-en="Research and leadership">研究与领导经历</h4>
-      <div><strong data-en="Rural revitalisation in China · 2024–2025">中国乡村振兴研究 · 2024–2025</strong><p data-en="Contributed to data collection, literature review and rural fieldwork.">参与资料整理、文献回顾与乡村实地调研。</p></div>
-      <div><strong data-en="SHSID Business Club · 2025–2026">上海中学国际部商业社 · 2025–2026</strong><p data-en="Founded the school’s first DECA chapter, led over 40 members and ran weekly workshops. Served as one of the first SPARK student coaches.">创立学校首个 DECA 分会，带领 40 多名成员并组织每周工作坊。担任 SPARK 设计思维挑战首批学生教练。</p></div>
-      <h4 data-en="Honors">荣誉</h4>
-      <ul class="resume-honors">
-            <li><time datetime="2026">2026<small data-en="Grade 12">12 年级</small></time><span data-en="Hong Kong Economics Olympiad · Individual Distinction, Top 4">香港经济学奥林匹克国际赛 · 个人优异奖，前四名</span></li>
-            <li><time datetime="2025">2025<small data-en="Grade 11">11 年级</small></time><span data-en="DECA International Career Development Conference (ICDC) · Award of Excellence">DECA 商业挑战赛（全球高中生商业挑战赛）· 国际赛卓越奖</span></li>
-            <li><time datetime="2025">2025<small data-en="Grade 11">11 年级</small></time><span data-en="IMMC · International finalist, top 7%">国际数学建模挑战赛 IMMC · 入围国际赛决赛，前 7%</span></li>
-            <li><time datetime="2024">2024<small data-en="Grade 10">10 年级</small></time><span data-en="World Economics Cup · Continental silver, top 15%">世界经济杯 · 洲际赛银奖，前 15%</span></li>
-            <li><time datetime="2023">2023<small data-en="Grade 9">9 年级</small></time><span data-en="Future Business Leaders of America (FBLA) · National top 10 in multiple events">FBLA 商业竞赛（美国未来商业领袖挑战赛）· 多个赛项进入全国前十</span></li>
-          </ul>
-      <h4 data-en="Skills">专业技能</h4>
-      <p data-en="Financial modelling, market research, data analysis, Excel, Python, TypeScript, JavaScript, Three.js and FastAPI.">财务建模、市场研究、数据分析、Excel、Python、TypeScript、JavaScript、Three.js、FastAPI</p>
-    </div>
-  </dialog>
+
   <dialog id="film">
     <button class="close" aria-label="关闭" data-label="Close">×</button>
     <h3 data-en="StockLens · A tale of two tomatoes">StockLens · 两颗番茄的故事</h3>
