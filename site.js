@@ -81,3 +81,17 @@ copy?.addEventListener('click',async () => {
   clearTimeout(copyTimer);
   copyTimer = setTimeout(() => copy.textContent = english ? 'Copy' : '复制',2400);
 });
+
+const cvPicker = document.querySelector('#cv-picker');
+if (cvPicker && typeof cvPicker.showModal === 'function') {
+  document.querySelectorAll('[data-resume-link]').forEach(link => {
+    link.setAttribute('aria-haspopup','dialog');
+    link.setAttribute('aria-controls','cv-picker');
+    link.addEventListener('click', event => {
+      if (event.ctrlKey || event.metaKey || event.shiftKey || event.altKey || event.button !== 0) return;
+      cvPicker.querySelector('[data-cv-web]').href = link.href;
+      cvPicker.showModal();
+      if (cvPicker.open) event.preventDefault();
+    });
+  });
+}

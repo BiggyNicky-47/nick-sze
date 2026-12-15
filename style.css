@@ -286,3 +286,11 @@ video{display:block;width:100%;max-height:70dvh;aspect-ratio:16/9;background:bla
 .resume-honors{list-style:none;padding:0}
 .resume-honors li{display:grid;grid-template-columns:66px 1fr;gap:10px;font-size:14px;margin-top:12px}
 @media(max-width:400px){.resume-body{font-size:14px}.resume-honors li{grid-template-columns:52px 1fr;font-size:13px}}
+
+#cv-picker:not([open]){display:none}
+#cv-picker{padding:clamp(18px,5.5vw,30px);width:min(92vw,424px)}
+#cv-picker .cv{gap:10px;padding:0;justify-content:space-between;border-top:1px solid #d7dfe5}
+#cv-picker .cv a{display:flex;align-items:center;min-height:56px;font-size:clamp(14px,3.9vw,16px)}
+#cv-picker .cv a[download]{font-size:14px;white-space:nowrap;color:#115b92}
+#cv-picker .cv-web{display:block;border-top:1px solid #d7dfe5;padding-top:16px;color:#22577f;font-size:14px}
+#cv-picker a:hover{text-decoration:underline}
